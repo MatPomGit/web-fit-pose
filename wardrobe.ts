@@ -60,6 +60,21 @@ export const defaultWardrobe: WardrobeItem[] = [
     name: 'Flannel Shirt',
     url: 'https://raw.githubusercontent.com/google/generative-ai-docs/main/site/en/tutorials/solutions/images/garment-library/flannel-shirt.png',
   },
+  {
+    id: 'graphic-t-shirt',
+    name: 'Graphic T-shirt',
+    url: 'https://raw.githubusercontent.com/google/generative-ai-docs/main/site/en/tutorials/solutions/images/garment-library/graphic-t-shirt.png',
+  },
+  {
+    id: 'v-neck-sweater',
+    name: 'V-neck Sweater',
+    url: 'https://raw.githubusercontent.com/google/generative-ai-docs/main/site/en/tutorials/solutions/images/garment-library/v-neck-sweater.png',
+  },
+  {
+    id: 'blouse',
+    name: 'Blouse',
+    url: 'https://raw.githubusercontent.com/google/generative-ai-docs/main/site/en/tutorials/solutions/images/garment-library/blouse.png',
+  },
   // --- New Bottoms ---
   {
     id: 'pleated-skirt',
